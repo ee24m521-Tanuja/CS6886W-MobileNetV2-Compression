@@ -80,6 +80,7 @@ Run the 10-Configuration Sweep
     --checkpoint outputs/best.pt \
     --wandb
 ```
+```bash
 Weight Bits	Activation Bits
 8	        8
 6	        8
@@ -91,7 +92,7 @@ Weight Bits	Activation Bits
 3	        4
 2	        4
 2	        2
-
+```
 Compression Method
 Weights: per-output-channel signed symmetric quantization.
 Activations: per-tensor unsigned affine min-max quantization.
